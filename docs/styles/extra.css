@@ -1,0 +1,16 @@
+.md-header {
+  background-color: #1E293B;
+}
+
+.md-sidebar {
+  background-color: #F8FAFC;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+}
+
+.md-typeset h2 {
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 4px;
+}

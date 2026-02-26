@@ -1,0 +1,28 @@
+site_name: Manual do Sistema Fluxo Ponto
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: blue
+
+extra_css:
+  - styles/extra.css
+
+nav:
+  - Início: index.md
+  - Login:
+      - Acessar o Sistema: login.md
+      - Criar Conta: criar-conta.md
+      - Recuperar Senha: recuperar-senha.md
+  - Registro de Jornada: registro-jornada.md
+  - Registros: registros.md
+  - Ajustes: ajustes.md
+  - Saldo Mensal: saldo.md
