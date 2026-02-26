@@ -1,0 +1,10 @@
+nav:
+  - Início: index.md
+  - Login:
+      - Acessar o Sistema: login.md
+      - Criar Conta: criar-conta.md
+      - Recuperar Senha: recuperar-senha.md
+  - Registro de Jornada: registro-jornada.md
+  - Registros: registros.md
+  - Ajustes: ajustes.md
+  - Saldo Mensal: saldo.md
